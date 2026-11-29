@@ -18,10 +18,8 @@ Comece por `01-Empresa/` e siga as pastas 02 a 05. Em cada uma, abra a planilha 
 50 funcionários · 42 computadores (27 ADM, 10 OPER, 3 ESP, 2 notebooks) · 1 servidor + 1 NAS · 5 multifuncionais e 3 impressoras de etiquetas · 5 APs · 3 firewalls · 3 switches.
 
 ## Links técnicos
-Tinkercad (IoT): COLE_O_LINK_AQUI
+Tinkercad (IoT): 
 
 Ferramentas: Excel, Word, Draw.io, Packet Tracer, Tinkercad e GitHub.
 
 Última atualização: 29/11/2026
-
-Privacidade: sem integrantes, RAs, e-mails, Word ou PDF identificado.
